@@ -1,8 +1,8 @@
 // ЭТО ГЛАВНЫЙ ФАЙЛ, КОТОРЫЙ ТЫ БУДЕШЬ МЕНЯТЬ
 const SHOP = {
-  name: "Гоблинская Лавка",
+  name: "UNITEDBYWAR",
   currency: "zł",
-  telegram: ""          // твой ник в Telegram без @, например "mybrand"
+  telegram: "@unitedbywar"          // твой ник в Telegram без @, например "mybrand"
 };
 
 // name   - название по-русски, nameEn - по-английски
