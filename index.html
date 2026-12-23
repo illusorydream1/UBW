@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Goblin Shop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="langs"><button data-lang="en">EN</button><button data-lang="ru">RU</button></div>
+<h1 id="title"></h1>
+<main>
+  <section class="window hero">
+    <div id="stage"></div>
+    <div class="stats">
+      <h2 data-i18n="outfit"></h2>
+      <ul id="outfit"></ul>
+      <div class="total"><span data-i18n="total"></span> <b id="total"></b></div>
+      <div class="row"><button id="order" data-i18n="order"></button><button id="clear" class="ghost" data-i18n="clear"></button></div>
+    </div>
+  </section>
+  <section id="bags"></section>
+  <aside class="preview">
+    <div class="tooltip">
+      <div id="viewer"><p data-i18n="spinHere"></p></div>
+      <h2 id="pName"></h2>
+      <div id="pInfo"></div>
+    </div>
+  </aside>
+</main>
+<nav id="bar" aria-label="Bags"></nav>
+<p class="hint" data-i18n="hint"></p>
+<script src="three.min.js"></script>
+<script src="i18n.js"></script>
+<script src="products.js"></script>
+<script src="goblin.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
